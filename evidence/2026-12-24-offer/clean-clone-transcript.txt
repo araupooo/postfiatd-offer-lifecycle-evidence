@@ -1,0 +1,8 @@
+$ git clone pack11 clone11
+$ cd clone11 && git rev-parse HEAD
+0266d508a4bf9419d8efa10d66add7d770e48c8b
+$ python3 evidence/2026-12-24-offer/harness/model.py > /tmp/harness-out.json 2>/tmp/harness-err.log; echo exit:$?; cat /tmp/harness-err.log
+exit:0
+HARNESS PASS: 45/45 cases passed
+digest: e5d30a32440494ea78cfe4e9c8b16f527df2d05dd2ef55bf561ed4d238243f11
+CLEAN CLONE PASS
