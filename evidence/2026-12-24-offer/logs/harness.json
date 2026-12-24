@@ -1,0 +1,234 @@
+{
+  "cases": [
+    {
+      "case": "flags_mask_hybrid_gated_by_permissioned_dex",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "extra_features_domain_needs_permissioned_dex",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_hybrid_without_domain_invalid_flag",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_ioc_and_fok_invalid_flag",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_expiration_bad_expiration",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_cancel_sequence_bad_sequence",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_illegal_net_bad_amount",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_xrp_for_xrp_bad_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_nonpositive_amount_bad_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_same_issue_redundant",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_currency_code",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_bad_issuer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_valid_offer_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_no_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_global_frozen",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_unfunded_offer",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_cancel_sequence_not_before_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_expired_deposit_preauth_gate",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_accept_asset_propagates",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_domain_not_member_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accept_missing_issuer_retry_vs_final",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accept_require_auth_no_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accept_require_auth_unauthorized",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accept_self_issuance_always",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accept_no_line_no_auth_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "accept_deep_frozen_line",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "consequences_max_xrp_spend",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cross_passive_threshold_incremented",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cross_fok_disallows_partial",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cross_unfunded_at_crossing",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cross_partial_buy_scales_remainder",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cross_partial_sell_scales_remainder",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fully_crossed_places_nothing",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_fok_unfilled_killed_fix1578",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_ioc_no_cross_killed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_ioc_partial_cross_success_unplaced",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_insufficient_reserve_uncrossed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_insufficient_reserve_crossed_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dir_full",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_places_offer_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_expired_short_circuits",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cancel_preflight_missing_sequence",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cancel_preclaim_sequence_and_account",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "cancel_missing_offer_idempotent_success",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "offer_delete_owner_count_and_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "e5d30a32440494ea78cfe4e9c8b16f527df2d05dd2ef55bf561ed4d238243f11",
+  "overall_pass": true,
+  "passed": 45,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 45
+}
